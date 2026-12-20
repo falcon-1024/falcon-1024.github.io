@@ -1,6 +1,6 @@
-# Abhi Patel Portfolio
+# Abhi Patel
 
-This repository contains a personal portfolio website built with Next.js and deployed to GitHub Pages. It is intended to showcase Abhi Patel's experience, projects, and contact information in a recruiter-friendly format.
+This repository contains a personal portfolio website built with Next.js and deployed to GitHub Pages. It is intended to showcase my experience, projects, and contact information in a recruiter-friendly format.
 
 The site is currently being refreshed to match the latest resume and present a stronger job-search profile. The current professional focus reflected in the latest CV is:
 
